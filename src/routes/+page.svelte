@@ -26,7 +26,7 @@
 <main>
   <h1
     class="my-8 bg-gradient-to-br from-pink-400 to-red-600 bg-clip-text text-center
-    text-4xl text-5xl font-extrabold uppercase text-transparent"
+    text-4xl text-5xl font-extrabold text-transparent uppercase"
   >
     <a href="https://ultirequiem.com/">UltiRequiem</a> Pokedex
   </h1>
@@ -44,7 +44,7 @@
   {#if !searchTerm}
     <button
       onclick={fetchPokemon}
-      class="mb-4 mt-2 rounded bg-blue-500 px-4 py-2 text-lg font-bold text-white hover:bg-blue-700"
+      class="mt-2 mb-4 rounded bg-blue-500 px-4 py-2 text-lg font-bold text-white hover:bg-blue-700"
     >
       Load More Pokemon
     </button>
