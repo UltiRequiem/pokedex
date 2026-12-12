@@ -167,8 +167,8 @@ importers:
   .:
     dependencies:
       '@ultirequiem/six':
-        specifier: ^2.0.7
-        version: 2.0.7
+        specifier: ^2.0.9
+        version: 2.0.9
     devDependencies:
       '@eslint/js':
         specifier: ^10.0.1
@@ -671,8 +671,8 @@ packages:
   '@ultirequiem/six@1.0.0':
     resolution: {integrity: sha512-plcRcreIwqvL6W9LcEjqBYLjEr6KQrTekTFm3AwEg5ESOuEEx1xMuhVakFAHOJkrL9+++/KXAiMQznH/u4ezVw==}
 
-  '@ultirequiem/six@2.0.7':
-    resolution: {integrity: sha512-bVyoMPvS/zmhd0ALIeQBpeS9Pv5LEfD0pAwD6vJIPdTeGc6/1TPgelP10MEuCaRhiOP7a8x4QsZo/vI+d4PCuA==}
+  '@ultirequiem/six@2.0.9':
+    resolution: {integrity: sha512-Zumzz5n4s3VABLWOnxk9iKbnIxM3Ed1WkI4BeOJIcBeSKmAn51acUERe5z3/0homMFKiI2F7yAIl7amzuvVM8w==}
     engines: {node: '>=20'}
 
   acorn-jsx@5.3.2:
@@ -1791,7 +1791,7 @@ snapshots:
 
   '@ultirequiem/six@1.0.0': {}
 
-  '@ultirequiem/six@2.0.7':
+  '@ultirequiem/six@2.0.9':
     dependencies:
       '@ultirequiem/random-number': 3.0.1
       '@ultirequiem/six': 1.0.0
