@@ -24,14 +24,17 @@
     I'm not the best at <span
       class="m-1 bg-gradient-to-br
     from-pink-400 to-blue-600 bg-clip-text text-3xl font-extrabold text-transparent"
-      >UI/UX</span
-    > yet 🤣
+    >
+      UI/UX
+    </span> yet 🤣
   </p>
 
   <p class="mt-5 text-purple-400">
     Check the source code on <a
       class="underline"
-      href="https://github.com/UltiRequiem/pokedex">GitHub</a
+      href="https://github.com/UltiRequiem/pokedex"
     >
+      GitHub
+    </a>
   </p>
 </main>
