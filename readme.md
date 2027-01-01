@@ -5,7 +5,7 @@
 > [TypeScript](https://typescriptlang.org) + [PokeAPI](https://pokeapi.co)
 
 This app was mainly made to learn SvelteKit and contribute to
-[Awesome SvelteKit](https://github.com/janosh/awesome-svelte-kit) 😆
+[Awesome SvelteKit](https://github.com/janosh/awesome-sveltekit) 😆
 
 ## Deploy
 
